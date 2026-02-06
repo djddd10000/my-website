@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国共产党光辉历史</title>
+  <style>
+    :root{
+      --red:#c62828;
+      --dark:#1f2937;
+      --gray:#6b7280;
+      --bg:#f9fafb;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+      background:var(--bg);
+      color:#111827;
+      line-height:1.7;
+    }
+    header{
+      background:linear-gradient(135deg,var(--red),#8e0000);
+      color:#fff;
+      padding:64px 16px;
+      text-align:center;
+    }
+    header h1{margin:0 0 12px;font-size:40px;letter-spacing:1px}
+    header p{margin:0;opacity:.95}
+
+    nav{
+      position:sticky;top:0;z-index:10;
+      background:#fff;border-bottom:1px solid #e5e7eb;
+    }
+    nav ul{
+      list-style:none;margin:0;padding:8px 16px;
+      display:flex;gap:16px;flex-wrap:wrap;justify-content:center;
+    }
+    nav a{color:var(--dark);text-decoration:none;padding:6px 10px;border-radius:8px}
+    nav a:hover{background:#fee2e2;color:var(--red)}
+
+    main{max-width:1100px;margin:0 auto;padding:32px 16px}
+
+    section{margin-bottom:56px}
+    section h2{
+      font-size:28px;margin-bottom:16px;position:relative;padding-left:14px
+    }
+    section h2::before{
+      content:"";position:absolute;left:0;top:8px;width:6px;height:24px;background:var(--red);border-radius:3px
+    }
+
+    .card{
+      background:#fff;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.06);
+      padding:20px;margin-bottom:16px
+    }
+
+    .timeline{position:relative;margin-left:12px}
+    .timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:#e5e7eb}
+    @media (max-width:640px){
+      header h1{font-size:28px}
+      .event{grid-template-columns:1fr}
+      .timeline::before{left:0}
+    }
+  footer{background:#111827;color:#e5e7eb;padding:24px 16px;text-align:center}
+    footer small{display:block;margin:0 auto;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>中国共产党光辉历史</h1>
+    <p>为民族独立、人民解放和国家富强、人民幸福而不懈奋斗</p>
+  </header>
+
+  
+
+  <main>
+    <section id="found">
+      <h2>初心与使命</h2>
+      <div class="card">
+        <p>中国共产党自1921年成立之初，就确立了鲜明的初心与使命：<strong>为中国人民谋幸福，为中华民族谋复兴，最终实现共产主义</strong>。这一崇高理想贯穿党的百余年奋斗历程，成为不断前进的精神动力。</p>
+      </div>
+    </section>
+
+    <section id="construction">
+      <h2>社会主义建设期（1921—1978）</h2>
+      <div class="card">
+        <p><strong>毛泽东</strong>领导中国革命取得胜利，完成新民主主义革命，建立中华人民共和国，确立社会主义基本制度，实现民族独立和人民解放。在此基础上，党领导人民开展社会主义建设的艰辛探索，推进国家工业化进程，逐步建立较为完整的工业体系和国民经济体系，在制度建设、社会动员和国家治理等方面积累了重要经验，为后续改革开放和现代化发展奠定了根本前提与物质基础。</p>
+      </div>
+    </section>
+
+    <section id="opening">
+      <h2>改革开放期（1978—2012）</h2>
+      <div class="card">
+        <p><strong>邓小平</strong>提出改革开放伟大决策，成功开辟中国特色社会主义道路，推动经济快速发展。</p>
+        <p><strong>江泽民</strong>提出“三个代表”重要思想，推进社会主义市场经济体制建立，中国综合国力显著增强。</p>
+        <p><strong>胡锦涛</strong>提出科学发展观，强调以人为本，促进经济社会协调可持续发展。</p>
+      </div>
+    </section>
+
+    <section id="newera">
+      <h2>新时代（2012至今）</h2>
+      <div class="card">
+        <p><strong>习近平</strong>提出习近平新时代中国特色社会主义思想，统筹推进“五位一体”总体布局和协调推进“四个全面”战略布局。</p>
+        <p>新时代取得的历史性成就包括：全面建成小康社会、脱贫攻坚取得全面胜利、科技创新能力显著提升、国际影响力不断增强，中华民族伟大复兴进入不可逆转的历史进程。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>creat to szy</small>
+  </footer>
+</body>
+</html>
